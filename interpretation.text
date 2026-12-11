@@ -1,0 +1,11 @@
+# BLAST Result Interpretation
+
+The query sequence was searched against the NCBI nucleotide database using the BLASTN program.
+
+The search identified several significant matches corresponding to the human hemoglobin subunit beta (HBB) gene.
+
+The top five matches belonged to Homo sapiens and showed 100% query coverage and 100% sequence identity, with an E-value of 0.0.
+
+These results indicate that the query sequence is highly similar to the identified HBB sequences. The different sample labels represent different human population samples.
+
+**Conclusion:** The BLAST analysis successfully identified matching human HBB gene sequences in the NCBI nucleotide database.

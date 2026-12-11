@@ -1,0 +1,5 @@
+Database: NCBI Nucleotide Collection (nt)
+Tool: BLASTN
+Query: Human HBB DNA
+Organism: Homo sapiens
+Date: 11 December 2026
